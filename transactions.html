@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>More Projects — Tradeable House Africa</title>
+<meta name="description" content="Tradeable House Africa is a structured trade execution house — aligning supply, capital, and delivery for high-value African development transactions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION — GC-01
+     Transparent over hero · Solid navy on scroll > 80px
+     ============================================================ -->
+<nav class="nav nav--transparent nav--project-page" id="nav" aria-label="Main navigation">
+  <div class="nav__inner">
+
+    <!-- Logo: shows logo.png when loaded, falls back to styled text -->
+    <a href="index.html" class="nav__logo" aria-label="Tradeable House Africa">
+      <img src="logo.png" alt="Tradeable House Africa" class="nav__logo-img">
+    </a>
+
+    <ul class="nav__links" role="list">
+      <li><a href="index.html#model">Capabilities</a></li>
+      <li><a href="index.html">Industries</a></li>
+      <li><a href="transactions.html">Projects</a></li>
+      <li><a href="index.html">About</a></li>
+    </ul>
+<button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navDrawer">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile navigation drawer -->
+<div class="nav-drawer" id="navDrawer" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+  <nav class="nav-drawer__links">
+    <a href="index.html#model" onclick="closeMenu()">Capabilities</a>
+    <a href="index.html" onclick="closeMenu()">Industries</a>
+    <a href="transactions.html" onclick="closeMenu()">Projects</a>
+    <a href="index.html" onclick="closeMenu()">About</a>
+  </nav>
+</div>
+
+
+<!-- ============================================================
+     MORE PROJECTS
+     All selected project rows
+     ============================================================ -->
+<section class="projects-cabinet projects-cabinet--dark projects-cabinet--standalone" id="projects" aria-labelledby="transactions-headline">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <span class="overline">More Projects</span>
+      <h1 class="section-headline" id="transactions-headline">Selected Transactions &amp; Projects</h1>
+      <p class="projects-cabinet__aggregate reveal">USD 231M structured across 4 transactions in 5 countries.</p>
+    </div>
+
+    <div class="project-transaction-list" data-project-list>
+<button class="project-transaction-row reveal" type="button" data-project-open="telecom" aria-haspopup="dialog" aria-controls="projectModal">
+        <span class="project-transaction-row__media">
+          <span class="project-transaction-row__status">Ongoing</span>
+          <img src="project-telecom-uganda.jpg" alt="Pan-African telecom tower rollout in Uganda and Ghana" loading="lazy" onerror="this.style.display='none';">
+        </span>
+        <span class="project-transaction-row__body">
+          <span class="project-transaction-row__sector">Telecommunications Infrastructure</span>
+          <span class="project-transaction-row__title">Telecom tower rollout</span>
+          <span class="project-transaction-row__location">Pan-African · Uganda, Ghana</span>
+          <span class="project-transaction-row__value">
+            <span class="project-transaction-row__value-label">Transaction Value</span>
+            <span class="project-transaction-row__value-figure">USD 150M</span>
+          </span>
+          <span class="project-transaction-row__cue">View details →</span>
+        </span>
+      </button>
+
+<button class="project-transaction-row project-transaction-row--reverse reveal" type="button" data-project-open="energy" aria-haspopup="dialog" aria-controls="projectModal">
+        <span class="project-transaction-row__media">
+          <span class="project-transaction-row__status">Ongoing</span>
+          <img src="project-energy-nigeria.jpg" alt="600+ km gas pipeline project in Nigeria" loading="lazy" onerror="this.style.display='none';">
+        </span>
+        <span class="project-transaction-row__body">
+          <span class="project-transaction-row__sector">Energy Infrastructure</span>
+          <span class="project-transaction-row__title">600+ km gas pipeline</span>
+          <span class="project-transaction-row__location">West Africa · Nigeria</span>
+          <span class="project-transaction-row__value">
+            <span class="project-transaction-row__value-label">Transaction Value</span>
+            <span class="project-transaction-row__value-figure">USD 60M</span>
+          </span>
+          <span class="project-transaction-row__cue">View details →</span>
+        </span>
+      </button>
+
+<button class="project-transaction-row reveal" type="button" data-project-open="healthcare" aria-haspopup="dialog" aria-controls="projectModal">
+        <span class="project-transaction-row__media">
+          <span class="project-transaction-row__status">Ongoing</span>
+          <img src="project-healthcare-gambia.jpg" alt="60-bed hospital facility project in Gambia" loading="lazy" onerror="this.style.display='none';">
+        </span>
+        <span class="project-transaction-row__body">
+          <span class="project-transaction-row__sector">Healthcare Infrastructure</span>
+          <span class="project-transaction-row__title">60-bed hospital facility</span>
+          <span class="project-transaction-row__location">West Africa · Gambia</span>
+          <span class="project-transaction-row__value">
+            <span class="project-transaction-row__value-label">Transaction Value</span>
+            <span class="project-transaction-row__value-figure">USD 16M</span>
+          </span>
+          <span class="project-transaction-row__cue">View details →</span>
+        </span>
+      </button>
+
+<button class="project-transaction-row project-transaction-row--reverse reveal" type="button" data-project-open="recycling" aria-haspopup="dialog" aria-controls="projectModal">
+        <span class="project-transaction-row__media">
+          <span class="project-transaction-row__status">Delivered</span>
+          <img src="project-industrial-recycling.jpg" alt="Plastics recycling expansion project in East Africa" loading="lazy" onerror="this.style.display='none';">
+        </span>
+        <span class="project-transaction-row__body">
+          <span class="project-transaction-row__sector">Industrial Recycling</span>
+          <span class="project-transaction-row__title">Plastics recycling expansion</span>
+          <span class="project-transaction-row__location">East Africa · Kenya</span>
+          <span class="project-transaction-row__value">
+            <span class="project-transaction-row__value-label">Transaction Value</span>
+            <span class="project-transaction-row__value-figure">USD 5M</span>
+          </span>
+          <span class="project-transaction-row__cue">View details →</span>
+        </span>
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title-telecom" aria-hidden="true">
+  <div class="project-modal__backdrop" data-project-close></div>
+  <div class="project-modal__panel" role="document" tabindex="-1">
+    <button class="project-modal__close" type="button" data-project-close>Close</button>
+
+    <article class="project-modal__project" data-project-panel="telecom">
+      <span class="project-modal__sector">Telecommunications Infrastructure</span>
+      <h3 class="project-modal__title" id="project-modal-title-telecom">Telecom tower rollout</h3>
+      <div class="project-modal__facts">
+        <span>
+          <span class="project-modal__label">Geography</span>
+          <span class="project-modal__fact">Pan-African · Uganda, Ghana</span>
+        </span>
+        <span>
+          <span class="project-modal__label">Status</span>
+          <span class="project-modal__fact">Ongoing</span>
+        </span>
+        <span>
+          <span class="project-modal__label">Transaction Value</span>
+          <span class="project-modal__fact project-modal__fact--value">USD 150M</span>
+        </span>
+      </div>
+      <div class="project-modal__detail">
+        <div>
+          <span class="project-modal__label">Role</span>
+          <p class="project-modal__role">Tradeable is currently supporting the first phase of a USD 150 million telecom tower rollout across multiple countries, starting with USD 12.5 million in Uganda.</p>
+        </div>
+        <div>
+          <span class="project-modal__label">Impact</span>
+          <ul class="project-modal__impact-list" role="list">
+            <li>Provides equipment aggregation and supply with 2-year deferred payment terms.</li>
+            <li>Allows the TowerCo to build towers faster while generating cash flow from monthly rentals from telecom companies.</li>
+            <li>Expands mobile and data network coverage.</li>
+            <li>Improves connectivity in underserved areas.</li>
+            <li>Supports digital infrastructure growth.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+<article class="project-modal__project" data-project-panel="energy" hidden>
+      <span class="project-modal__sector">Energy Infrastructure</span>
+      <h3 class="project-modal__title" id="project-modal-title-energy">600+ km gas pipeline</h3>
+      <div class="project-modal__facts">
+        <span>
+          <span class="project-modal__label">Geography</span>
+          <span class="project-modal__fact">West Africa · Nigeria</span>
+        </span>
+        <span>
+          <span class="project-modal__label">Status</span>
+          <span class="project-modal__fact">Ongoing</span>
+        </span>
+        <span>
+          <span class="project-modal__label">Transaction Value</span>
+          <span class="project-modal__fact project-modal__fact--value">USD 60M</span>
+        </span>
+      </div>
+      <div class="project-modal__detail">
+        <div>
+          <span class="project-modal__label">Role</span>
+          <p class="project-modal__role">Tradeable is supporting USD 60 million in supply chain execution for a 600+ km gas pipeline in Nigeria. This landmark project is expected to reduce gas flaring from oil fields while improving air quality.</p>
+        </div>
+        <div>
+          <span class="project-modal__label">Impact</span>
+          <ul class="project-modal__impact-list" role="list">
+            <li>Aligned project cash flows by providing deferred payment terms for key project inputs, linked to future milestone-based repayments.</li>
+            <li>Supports large-scale power generation, with approximately 3,000+ MW potential.</li>
+            <li>Enables industrial development across regions.</li>
+            <li>Strengthens long-term energy infrastructure.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+<article class="project-modal__project" data-project-panel="healthcare" hidden>
+      <span class="project-modal__sector">Healthcare Infrastructure</span>
+      <h3 class="project-modal__title" id="project-modal-title-healthcare">60-bed hospital facility</h3>
+      <div class="project-modal__facts">
+        <span>
+          <span class="project-modal__label">Geography</span>
+          <span class="project-modal__fact">West Africa · Gambia</span>
+        </span>
+        <span>
+          <span class="project-modal__label">Status</span>
+          <span class="project-modal__fact">Ongoing</span>
+        </span>
+        <span>
+          <span class="project-modal__label">Transaction Value</span>
+          <span class="project-modal__fact project-modal__fact--value">USD 16M</span>
+        </span>
+      </div>
+      <div class="project-modal__detail">
+        <div>
+          <span class="project-modal__label">Role</span>
+          <p class="project-modal__role">Tradeable is supporting USD 16 million in supply chain execution for the construction and full fit-out of a 60-bed international standard hospital facility, and is also coordinating medical equipment and construction inputs.</p>
+        </div>
+        <div>
+          <span class="project-modal__label">Impact</span>
+          <ul class="project-modal__impact-list" role="list">
+            <li>Made project-based trade liquidity available for both local and international procurement of construction inputs and equipment.</li>
+            <li>Created immediate construction jobs.</li>
+            <li>Expected to create an additional 200 to 300+ medical service jobs upon completion.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+<article class="project-modal__project" data-project-panel="recycling" hidden>
+      <span class="project-modal__sector">Industrial Recycling</span>
+      <h3 class="project-modal__title" id="project-modal-title-recycling">Plastics recycling expansion</h3>
+      <div class="project-modal__facts">
+        <span>
+          <span class="project-modal__label">Geography</span>
+          <span class="project-modal__fact">East Africa · Kenya</span>
+        </span>
+        <span>
+          <span class="project-modal__label">Status</span>
+          <span class="project-modal__fact">Delivered</span>
+        </span>
+        <span>
+          <span class="project-modal__label">Transaction Value</span>
+          <span class="project-modal__fact project-modal__fact--value">USD 5M</span>
+        </span>
+      </div>
+      <div class="project-modal__detail">
+        <div>
+          <span class="project-modal__label">Role</span>
+          <p class="project-modal__role">Tradeable supported the USD 5 million expansion of a plastics recycling facility through the procurement facilitation of industrial equipment, accessories, and civil works inputs for the new building. Tradeable also supports monthly raw material supplies, including HDPE, LDPE, and other key inputs.</p>
+        </div>
+        <div>
+          <span class="project-modal__label">Impact</span>
+          <ul class="project-modal__impact-list" role="list">
+            <li>Provided a 2-year trade credit solution for the expansion, easing working capital pressure on the business as it progressed.</li>
+            <li>Reduces plastic waste while allowing the company to produce more eco-friendly products.</li>
+            <li>Supports circular economy initiatives.</li>
+            <li>Strengthens local manufacturing supply chains.</li>
+            <li>Creates employment across collection and processing.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </div>
+</div>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+
+    <div class="footer__grid">
+
+      <!-- Column 1: Logo + tagline -->
+      <div>
+        <div class="footer__logo-wrap">
+          <div class="nav__logo-mark" aria-hidden="true">T</div>
+          <span class="footer__logo-text">Tradeable House Africa</span>
+        </div>
+        <p class="footer__tagline">
+          Structured trade execution across Africa. Aligning supply, capital, and delivery for high-value development transactions.
+        </p>
+      </div>
+
+      <!-- Column 2: Navigate -->
+      <div>
+        <div class="footer__heading">Navigate</div>
+        <ul class="footer__links" role="list">
+          <li><a href="index.html#model">Capabilities</a></li>
+          <li><a href="index.html">Industries</a></li>
+          <li><a href="transactions.html">Selected projects</a></li>
+          <li><a href="index.html">Geographic reach</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Company -->
+      <div>
+        <div class="footer__heading">Company</div>
+        <ul class="footer__links" role="list">
+          <li><a href="index.html">About</a></li>
+          <li><a href="index.html">Risk &amp; governance</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Office contacts (GC-13) -->
+      <div>
+        <span class="footer__office-label">Head office — United Arab Emirates</span>
+        <address class="footer__address" style="font-style:normal;">
+          T1-4F_08, Explorer Business Hub<br>
+          RAKEZ Business Zones, Al Jazeera Al Hamra<br>
+          Ras Al Khaimah, United Arab Emirates<br>
+          P.O. Box 121253<br>
+          <a href="tel:+97175016205" style="color:inherit;">+971 (0) 7 501 6205</a>
+        </address>
+
+        <span class="footer__office-label">Marketing partner office — Kenya</span>
+        <address class="footer__address" style="font-style:normal;">
+          7th Floor, Orbit Place<br>
+          Westlands Road, Westlands<br>
+          Nairobi, Kenya<br>
+          <a href="tel:+254202000848" style="color:inherit;">+254 (020) 2000848</a>
+        </address>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer__bottom">
+      <span class="footer__copy">
+        &copy; 2026 Tradeable House Africa. All rights reserved.
+      </span>
+      <div class="footer__social" role="list" aria-label="Social media links">
+        <a href="https://linkedin.com/company/tradeable-house-africa"
+           aria-label="LinkedIn" target="_blank" rel="noopener noreferrer" role="listitem">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+        <a href="https://facebook.com/tradeablehouseafrica"
+           aria-label="Facebook" target="_blank" rel="noopener noreferrer" role="listitem">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ── START AT TOP: the pinned hero must begin at phase 1 on every load ── */
+  if ('scrollRestoration' in window.history) {
+    window.history.scrollRestoration = 'manual';
+  }
+  window.scrollTo(0, 0);
+  window.addEventListener('load', function () { window.scrollTo(0, 0); });
+  window.addEventListener('pageshow', function (e) {
+    if (e.persisted) { window.scrollTo(0, 0); }
+  });
+
+  /* ── NAV: transparent → solid on scroll > 80px ── */
+  var nav           = document.getElementById('nav');
+  var scrollTarget  = 80;
+
+  function updateNav() {
+    var y = window.scrollY || window.pageYOffset;
+    if (y > scrollTarget) {
+      nav.classList.remove('nav--transparent');
+      nav.classList.add('nav--solid');
+    } else {
+      nav.classList.add('nav--transparent');
+      nav.classList.remove('nav--solid');
+    }
+  }
+  window.addEventListener('scroll', updateNav, { passive: true });
+  updateNav();
+
+  /* ── SCROLL INDICATOR: fade out on scroll > 200px ── */
+  var scrollIndicator = document.getElementById('scrollIndicator');
+  if (scrollIndicator) {
+    window.addEventListener('scroll', function () {
+      var y = window.scrollY || window.pageYOffset;
+      var opacity = Math.max(0, 1 - y / 200);
+      scrollIndicator.style.opacity = String(opacity);
+      scrollIndicator.style.pointerEvents = opacity < 0.05 ? 'none' : '';
+    }, { passive: true });
+  }
+
+  /* ── MOBILE MENU ── */
+  var hamburger = document.getElementById('hamburger');
+  var drawer    = document.getElementById('navDrawer');
+  var menuOpen  = false;
+  var menuLastTrigger = null;
+  var menuFocusableSelector = [
+    'a[href]',
+    'button:not([disabled])',
+    '[tabindex]:not([tabindex="-1"])'
+  ].join(',');
+
+  drawer.setAttribute('aria-hidden', 'true');
+
+  function getMenuFocusableEls() {
+    return Array.prototype.slice.call(drawer.querySelectorAll(menuFocusableSelector)).filter(function (el) {
+      return el.offsetParent !== null || el === document.activeElement;
+    });
+  }
+
+  function openMenu() {
+    menuOpen = true;
+    menuLastTrigger = document.activeElement;
+    drawer.classList.add('open');
+    drawer.setAttribute('aria-hidden', 'false');
+    hamburger.classList.add('open');
+    hamburger.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+    window.setTimeout(function () {
+      var focusableEls = getMenuFocusableEls();
+      (focusableEls[0] || drawer).focus();
+    }, 0);
+  }
+
+  window.closeMenu = function () {
+    menuOpen = false;
+    drawer.classList.remove('open');
+    drawer.setAttribute('aria-hidden', 'true');
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+    if (menuLastTrigger && typeof menuLastTrigger.focus === 'function') {
+      menuLastTrigger.focus();
+    }
+    menuLastTrigger = null;
+  };
+
+  hamburger.addEventListener('click', function () {
+    menuOpen ? window.closeMenu() : openMenu();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (!menuOpen) return;
+    if (e.key === 'Escape') {
+      window.closeMenu();
+      return;
+    }
+    if (e.key !== 'Tab') return;
+
+    var focusableEls = getMenuFocusableEls();
+    if (!focusableEls.length) {
+      e.preventDefault();
+      drawer.focus();
+      return;
+    }
+
+    var firstFocusable = focusableEls[0];
+    var lastFocusable = focusableEls[focusableEls.length - 1];
+
+    if (e.shiftKey && document.activeElement === firstFocusable) {
+      e.preventDefault();
+      lastFocusable.focus();
+    } else if (!e.shiftKey && document.activeElement === lastFocusable) {
+      e.preventDefault();
+      firstFocusable.focus();
+    }
+  });
+
+  /* ── SCROLL-TRIGGERED REVEAL (IntersectionObserver) ── */
+  var revealEls = document.querySelectorAll('.reveal');
+
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.12,
+      rootMargin: '0px 0px -48px 0px'
+    });
+
+    revealEls.forEach(function (el) { observer.observe(el); });
+
+  } else {
+    /* Fallback: show everything immediately */
+    revealEls.forEach(function (el) { el.classList.add('visible'); });
+  }
+
+  /* Project row disclosure */
+  var projectList = document.querySelector('[data-project-list]');
+
+  /* Project detail modal */
+  var projectModal = document.getElementById('projectModal');
+  if (projectModal) {
+    var projectOpeners = Array.prototype.slice.call(document.querySelectorAll('[data-project-open]'));
+    var projectPanels = Array.prototype.slice.call(projectModal.querySelectorAll('[data-project-panel]'));
+    var projectCloseEls = Array.prototype.slice.call(projectModal.querySelectorAll('[data-project-close]'));
+    var projectModalPanel = projectModal.querySelector('.project-modal__panel');
+    var projectLastTrigger = null;
+    var projectFocusableSelector = [
+      'a[href]',
+      'button:not([disabled])',
+      'input:not([disabled])',
+      'select:not([disabled])',
+      'textarea:not([disabled])',
+      '[tabindex]:not([tabindex="-1"])'
+    ].join(',');
+
+    function projectModalIsOpen() {
+      return projectModal.classList.contains('is-open');
+    }
+
+    function getProjectFocusableEls() {
+      return Array.prototype.slice.call(projectModal.querySelectorAll(projectFocusableSelector)).filter(function (el) {
+        return !el.closest('[hidden]') && !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+      });
+    }
+
+    function setActiveProject(projectId) {
+      projectPanels.forEach(function (panel) {
+        var isActive = panel.getAttribute('data-project-panel') === projectId;
+        panel.hidden = !isActive;
+        if (isActive) {
+          var title = panel.querySelector('.project-modal__title');
+          if (title && title.id) {
+            projectModal.setAttribute('aria-labelledby', title.id);
+          }
+        }
+      });
+    }
+
+    function openProjectModal(projectId, trigger) {
+      setActiveProject(projectId);
+      projectLastTrigger = trigger;
+      projectModal.classList.add('is-open');
+      projectModal.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('project-modal-open');
+
+      window.setTimeout(function () {
+        var focusableEls = getProjectFocusableEls();
+        (focusableEls[0] || projectModalPanel).focus();
+      }, 0);
+    }
+
+    function closeProjectModal() {
+      if (!projectModalIsOpen()) return;
+      projectModal.classList.remove('is-open');
+      projectModal.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('project-modal-open');
+
+      if (projectLastTrigger && typeof projectLastTrigger.focus === 'function') {
+        projectLastTrigger.focus();
+      }
+      projectLastTrigger = null;
+    }
+
+    projectOpeners.forEach(function (opener) {
+      opener.addEventListener('click', function () {
+        openProjectModal(opener.getAttribute('data-project-open'), opener);
+      });
+    });
+
+    projectCloseEls.forEach(function (closer) {
+      closer.addEventListener('click', closeProjectModal);
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (!projectModalIsOpen()) return;
+
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closeProjectModal();
+        return;
+      }
+
+      if (e.key !== 'Tab') return;
+
+      var focusableEls = getProjectFocusableEls();
+      if (!focusableEls.length) {
+        e.preventDefault();
+        projectModalPanel.focus();
+        return;
+      }
+
+      var firstEl = focusableEls[0];
+      var lastEl = focusableEls[focusableEls.length - 1];
+
+      if (e.shiftKey && document.activeElement === firstEl) {
+        e.preventDefault();
+        lastEl.focus();
+      } else if (!e.shiftKey && document.activeElement === lastEl) {
+        e.preventDefault();
+        firstEl.focus();
+      }
+    });
+  }
+
+  /* ── CAPABILITY LIST ACTIVE STATE ──────────────────────
+     The list remains in normal document flow. On desktop with motion
+     allowed, the item nearest the upper-third activation line becomes
+     active while the others stay readable but visually recessed. ── */
+  var capabilityList = document.querySelector('[data-capability-list]');
+  if (capabilityList) {
+    var capabilityItems = Array.prototype.slice.call(capabilityList.querySelectorAll('[data-capability-item]'));
+    var capabilityObserver = null;
+    var reduceMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var mobileCapabilityQuery = window.matchMedia('(max-width: 640px)');
+
+    function canEnhanceCapabilities() {
+      return ('IntersectionObserver' in window) &&
+             !reduceMotionQuery.matches &&
+             !mobileCapabilityQuery.matches;
+    }
+
+    function setActiveCapability(activeIndex) {
+      capabilityItems.forEach(function (item, index) {
+        item.classList.toggle('is-active', index === activeIndex);
+      });
+    }
+
+    function updateActiveCapability() {
+      var activationLine = window.innerHeight * 0.34;
+      var activeIndex = 0;
+
+      capabilityItems.forEach(function (item, index) {
+        var rect = item.getBoundingClientRect();
+        if (rect.top <= activationLine && rect.bottom > 0) {
+          activeIndex = index;
+        }
+      });
+
+      setActiveCapability(activeIndex);
+    }
+
+    function disableCapabilityEnhancement() {
+      if (capabilityObserver) {
+        capabilityObserver.disconnect();
+        capabilityObserver = null;
+      }
+
+      capabilityList.classList.remove('is-enhanced');
+      capabilityItems.forEach(function (item) { item.classList.remove('is-active'); });
+    }
+
+    function enableCapabilityEnhancement() {
+      if (!canEnhanceCapabilities()) {
+        disableCapabilityEnhancement();
+        return;
+      }
+
+      capabilityList.classList.add('is-enhanced');
+      setActiveCapability(0);
+
+      if (capabilityObserver) {
+        capabilityObserver.disconnect();
+      }
+
+      capabilityObserver = new IntersectionObserver(function () {
+        updateActiveCapability();
+      }, {
+        threshold: 0.01,
+        rootMargin: '0px 0px -66% 0px'
+      });
+
+      capabilityItems.forEach(function (item) { capabilityObserver.observe(item); });
+      updateActiveCapability();
+    }
+
+    enableCapabilityEnhancement();
+    window.addEventListener('resize', updateActiveCapability);
+
+    if (typeof reduceMotionQuery.addEventListener === 'function') {
+      reduceMotionQuery.addEventListener('change', enableCapabilityEnhancement);
+      mobileCapabilityQuery.addEventListener('change', enableCapabilityEnhancement);
+    } else if (typeof reduceMotionQuery.addListener === 'function') {
+      reduceMotionQuery.addListener(enableCapabilityEnhancement);
+      mobileCapabilityQuery.addListener(enableCapabilityEnhancement);
+    }
+  }
+
+
+  /* ── CAP-INTRO: anchor-arrival affordance ──
+     Reaching #model from a nav/anchor link otherwise drops the visitor on the
+     pure-image first screen with no cue. On anchor arrival we ease to the frame
+     where the copy overlays the still-pinned image and play a one-time fade-up
+     on the text, so it reads as "scroll continues here" rather than a dead
+     image. Natural scroll-through is untouched. */
+  var capIntro = document.querySelector('.cap-intro');
+  var capIntroText = capIntro ? capIntro.querySelector('.cap-intro__text') : null;
+  var capIntroHeadline = capIntro ? capIntro.querySelector('.cap-intro__headline') : null;
+  if (capIntro && capIntroText && capIntroHeadline) {
+    var capReduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function playCapIntroText() {
+      /* Force the hidden state to paint, then replay so the entrance is
+         always visible even on a repeat visit to the anchor. */
+      capIntroText.classList.remove('cap-intro__text--enter');
+      void capIntroText.offsetWidth;
+      capIntroText.classList.add('cap-intro__text--enter');
+    }
+
+    function focusCapIntroFrame() {
+      /* Position the headline ~32% down the viewport — clear of the nav and
+         comfortably composited over the pinned image — independent of the
+         section's internal 100vh lead-in math. */
+      var rect = capIntroHeadline.getBoundingClientRect();
+      var target = rect.top + window.pageYOffset - (window.innerHeight * 0.32);
+      target = Math.max(target, 0);
+
+      window.scrollTo({ top: target, behavior: capReduceMotion ? 'auto' : 'smooth' });
+      window.setTimeout(playCapIntroText, capReduceMotion ? 0 : 460);
+    }
+
+    var capIntroAnchors = Array.prototype.slice.call(
+      document.querySelectorAll('a[href$="#model"]')
+    );
+    capIntroAnchors.forEach(function (anchor) {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (typeof window.closeMenu === 'function') {
+          window.closeMenu();
+        }
+        /* Intentionally do NOT write #model to the URL — leaving the hash in
+           the address bar made every subsequent reload jump to this section.
+           The scroll + entrance happen in-session via JS instead. */
+        focusCapIntroFrame();
+      });
+    });
+
+    /* Always open the page at the top. If a stale #model hash is sitting in
+       the address bar (e.g. from an earlier visit), strip it and reset scroll
+       so the site loads on the hero rather than jumping here. */
+    if (window.location.hash === '#model') {
+      if (window.history && typeof window.history.replaceState === 'function') {
+        window.history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+      if ('scrollRestoration' in window.history) {
+        window.history.scrollRestoration = 'manual';
+      }
+      window.scrollTo(0, 0);
+      window.addEventListener('load', function () {
+        window.scrollTo(0, 0);
+      });
+    }
+  }
+
+
+  /* ── HERO SCROLLYTELLING PREVIEW ── */
+  var scrollyHero = document.querySelector('.hero--scrolly');
+  if (scrollyHero) {
+    var scrollyPin = scrollyHero.querySelector('.hero__pin');
+    var scrollyVideo = scrollyHero.querySelector('.hero__video');
+    var scrollyStages = Array.prototype.slice.call(scrollyHero.querySelectorAll('.scrolly-stage'));
+    var scrollyCards = Array.prototype.slice.call(scrollyHero.querySelectorAll('.scrolly-card'));
+    var executionChain = scrollyHero.querySelector('.execution-chain');
+    var executionChainNodes = Array.prototype.slice.call(scrollyHero.querySelectorAll('.execution-chain__node'));
+    var executionChainConnectors = Array.prototype.slice.call(scrollyHero.querySelectorAll('.execution-chain__connector'));
+    var introRevealSteps = Array.prototype.slice.call(scrollyHero.querySelectorAll('.hero-intro-reveal'));
+    var finalRevealSteps = Array.prototype.slice.call(scrollyHero.querySelectorAll('.hero-final-reveal'));
+    var introReplayPrimed = false;
+    var finalReplayPrimed = false;
+    var chainRevealPrimed = false;
+
+    function clamp(value, min, max) {
+      return Math.min(Math.max(value, min), max);
+    }
+
+    function segment(value, start, end) {
+      if (end === start) return 0;
+      return clamp((value - start) / (end - start), 0, 1);
+    }
+
+    function smoothStep(value) {
+      value = clamp(value, 0, 1);
+      return value * value * (3 - (2 * value));
+    }
+
+    function stageOpacity(progress, inStart, inEnd, outStart, outEnd) {
+      var intro = smoothStep(segment(progress, inStart, inEnd));
+      var outro = 1 - smoothStep(segment(progress, outStart, outEnd));
+      return clamp(Math.min(intro, outro), 0, 1);
+    }
+
+    function applyStage(el, progress, config) {
+      if (config.fixedPace) {
+        var active = progress >= config.activeStart && progress <= config.activeEnd;
+        var beforeActive = progress < config.activeStart;
+        var y = active ? 0 : (beforeActive ? 18 : -14);
+
+        el.style.opacity = active ? '1' : '0';
+        el.style.transform = 'translate3d(0, ' + y + 'px, 0)';
+        el.style.pointerEvents = active ? 'auto' : 'none';
+        return;
+      }
+
+      var opacity = stageOpacity(progress, config.inStart, config.inEnd, config.outStart, config.outEnd);
+      var travel = segment(progress, config.inStart, config.outEnd);
+      var scrubY = 3 - (travel * 6);
+
+      if (config.initialVisible && progress <= config.outStart) {
+        opacity = 1;
+        scrubY = 0 - (segment(progress, 0, config.outStart) * 1.5);
+      }
+
+      el.style.opacity = opacity.toFixed(3);
+      el.style.transform = 'translate3d(0, ' + scrubY.toFixed(1) + 'px, 0)';
+      el.style.pointerEvents = opacity > 0.84 ? 'auto' : 'none';
+    }
+
+    function resetIntroRevealSequence() {
+      if (!introRevealSteps.length) return;
+      introRevealSteps.forEach(function (step) {
+        step.classList.remove('is-intro-visible');
+      });
+    }
+
+    function playIntroRevealSequence() {
+      if (!introRevealSteps.length) return;
+      resetIntroRevealSequence();
+      /* Force the browser to register the hidden state before replaying. */
+      void introRevealSteps[0].offsetWidth;
+      window.requestAnimationFrame(function () {
+        introRevealSteps.forEach(function (step) {
+          step.classList.add('is-intro-visible');
+        });
+      });
+    }
+
+    function updateIntroRevealReplay(progress) {
+      if (!introRevealSteps.length) return;
+
+      /* Reveal once, then persist — no reset on scroll-back. */
+      if (!introReplayPrimed && progress <= 0.5) {
+        playIntroRevealSequence();
+        introReplayPrimed = true;
+      }
+    }
+
+
+    function resetFinalRevealSequence() {
+      if (!finalRevealSteps.length) return;
+      finalRevealSteps.forEach(function (step) {
+        step.classList.remove('is-final-visible');
+      });
+    }
+
+    function playFinalRevealSequence() {
+      if (!finalRevealSteps.length) return;
+      resetFinalRevealSequence();
+      /* Force the browser to register the hidden state before replaying. */
+      void finalRevealSteps[0].offsetWidth;
+      window.requestAnimationFrame(function () {
+        finalRevealSteps.forEach(function (step) {
+          step.classList.add('is-final-visible');
+        });
+      });
+    }
+
+    function updateFinalRevealReplay(progress) {
+      if (!finalRevealSteps.length) return;
+
+      /* Reveal once, then persist. */
+      if (!finalReplayPrimed && progress >= 0.75) {
+        playFinalRevealSequence();
+        finalReplayPrimed = true;
+      }
+    }
+
+    function resetExecutionChainSequence() {
+      if (!executionChainNodes.length) return;
+
+      if (executionChain) {
+        executionChain.classList.remove('is-complete');
+      }
+
+      executionChainNodes.forEach(function (node) {
+        node.style.transitionDelay = '0ms';
+        node.classList.remove('is-chain-visible');
+      });
+
+      executionChainConnectors.forEach(function (connector) {
+        connector.style.transitionDelay = '0ms';
+        connector.classList.remove('is-chain-visible');
+      });
+    }
+
+    function playExecutionChainSequence() {
+      if (!executionChainNodes.length) return;
+
+      resetExecutionChainSequence();
+      void executionChainNodes[0].offsetWidth;
+
+      window.requestAnimationFrame(function () {
+        executionChainNodes.forEach(function (node, index) {
+          node.style.transitionDelay = (index * 200) + 'ms';
+          node.classList.add('is-chain-visible');
+        });
+
+        executionChainConnectors.forEach(function (connector, index) {
+          connector.style.transitionDelay = (120 + (index * 200)) + 'ms';
+          connector.classList.add('is-chain-visible');
+        });
+
+        window.setTimeout(function () {
+          if (executionChain && chainRevealPrimed) {
+            executionChain.classList.add('is-complete');
+          }
+        }, 1000);
+      });
+    }
+
+    function applyExecutionChainSequence(progress) {
+      if (!executionChainNodes.length) return;
+
+      /* Reveal once, then persist. */
+      if (!chainRevealPrimed && progress >= 0.33) {
+        playExecutionChainSequence();
+        chainRevealPrimed = true;
+      }
+    }
+
+    var targetProgress = 0;
+    var smoothProgress = 0;
+    var ticking = false;
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function renderScrollyHero(progress) {
+      scrollyHero.style.setProperty('--scrolly-progress', progress.toFixed(4));
+
+      if (scrollyVideo) {
+        var scale = 1 + (progress * 0.006);
+        scrollyVideo.style.transform = 'translateZ(0) scale(' + scale.toFixed(4) + ')';
+        scrollyVideo.style.filter = 'brightness(1) saturate(1.02)';
+      }
+
+      var configs = [
+        { fixedPace: true, activeStart: 0.00, activeEnd: 0.31, initialVisible: true },
+        { fixedPace: true, activeStart: 0.33, activeEnd: 0.73 },
+        { fixedPace: true, activeStart: 0.75, activeEnd: 1.00 }
+      ];
+
+      scrollyStages.forEach(function (stage, index) {
+        applyStage(stage, progress, configs[index] || configs[0]);
+      });
+
+      updateIntroRevealReplay(progress);
+      updateFinalRevealReplay(progress);
+      applyExecutionChainSequence(progress);
+
+      scrollyCards.forEach(function (card) {
+        card.style.opacity = '1';
+        card.style.transform = 'translate3d(0, 0, 0)';
+      });
+    }
+
+    function measureProgress() {
+      if (!scrollyHero) return 0;
+      /* Pinned scrolly now runs on portrait phones too. Only bail on SHORT
+         LANDSCAPE phones, where a pinned full-height sequence can't fit. */
+      if (window.matchMedia('(max-height: 600px) and (orientation: landscape)').matches) return 0;
+      var rect = scrollyHero.getBoundingClientRect();
+      var scrollable = Math.max(scrollyHero.offsetHeight - window.innerHeight, 1);
+      return clamp(-rect.top / scrollable, 0, 1);
+    }
+
+    function animationLoop() {
+      targetProgress = measureProgress();
+      if (reduceMotion) {
+        smoothProgress = targetProgress;
+      } else {
+        smoothProgress += (targetProgress - smoothProgress) * 0.19;
+      }
+      renderScrollyHero(smoothProgress);
+
+      if (Math.abs(targetProgress - smoothProgress) > 0.0008) {
+        window.requestAnimationFrame(animationLoop);
+      } else {
+        ticking = false;
+      }
+    }
+
+    function updateScrollyHero() {
+      targetProgress = measureProgress();
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(animationLoop);
+      }
+    }
+
+    smoothProgress = measureProgress();
+    introReplayPrimed = true; /* entrance is played explicitly on load below (rig-independent) */
+    renderScrollyHero(smoothProgress);
+    window.addEventListener('scroll', updateScrollyHero, { passive: true });
+    window.addEventListener('resize', function () {
+      smoothProgress = measureProgress();
+      renderScrollyHero(smoothProgress);
+    });
+
+    /* The scroll rig is retired (single static stage), so the phase-1 entrance
+       no longer rides on scroll progress. Play it once on load. The function
+       forces the hidden state to paint, then adds the class on the next frame,
+       so the fade/rise transition is always visible. */
+    if (reduceMotion) {
+      introRevealSteps.forEach(function (step) { step.classList.add('is-intro-visible'); });
+    } else {
+      playIntroRevealSequence();
+    }
+  }
+
+
+
+
+})();
+</script>
+</body>
+</html>
