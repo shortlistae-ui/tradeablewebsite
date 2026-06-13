@@ -4819,3 +4819,131 @@ ul, ol { list-style: none; }
     transition: none !important;
   }
 }
+
+/* ================================================
+   RISK & GOVERNANCE HERO
+   Sticky image · fixed title · scrolling lede
+   ================================================ */
+.rg-hero {
+  position: relative;
+  background: var(--c-navy);
+  overflow: clip;
+}
+
+.rg-hero__media {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  min-height: 640px;
+  overflow: hidden;
+  isolation: isolate;
+  background-image:
+    url('business-people-discussing-charts-and-graphs-at-ni-2026-03-18-14-56-59-utc.jpg'),
+    linear-gradient(150deg, var(--c-navy) 0%, var(--c-navy-mid) 55%, var(--c-navy-light) 100%);
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+}
+
+.rg-hero__media::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgba(0,15,34,0.58) 0%, rgba(0,15,34,0.34) 42%, rgba(0,15,34,0.08) 100%),
+    linear-gradient(180deg, rgba(0,15,34,0.18) 0%, rgba(0,15,34,0.06) 48%, rgba(0,15,34,0.36) 100%);
+  pointer-events: none;
+}
+
+.rg-hero__media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: var(--c-navy);
+  mix-blend-mode: color;
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.rg-hero__title {
+  position: absolute;
+  z-index: 3;
+  left: var(--site-edge-pad, var(--container-pad));
+  right: var(--site-edge-pad, var(--container-pad));
+  top: clamp(142px, 18vh, 212px);
+  max-width: 900px;
+}
+
+.rg-hero__headline {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(40px, 5.4vw, 72px);
+  line-height: 1.06;
+  letter-spacing: -0.5px;
+  color: #fff;
+  margin: 12px 0 0;
+  text-shadow: 0 1px 18px rgba(0,15,34,0.55);
+}
+
+.rg-hero__copy {
+  position: relative;
+  z-index: 2;
+  margin-top: -100vh;
+  padding-top: 126vh;
+  padding-bottom: 24vh;
+}
+
+.rg-hero__copy::before {
+  content: '';
+  position: absolute;
+  top: 100vh;
+  left: 0;
+  right: 0;
+  height: 120vh;
+  z-index: -1;
+  background: linear-gradient(
+    180deg,
+    rgba(0,15,34,0) 0%,
+    rgba(0,15,34,0.28) 22%,
+    rgba(0,15,34,0.30) 74%,
+    rgba(0,15,34,0) 100%
+  );
+  pointer-events: none;
+}
+
+.rg-hero__lede {
+  max-width: 560px;
+  margin-left: var(--site-edge-pad, var(--container-pad));
+  margin-right: var(--site-edge-pad, var(--container-pad));
+  font-family: var(--font-body);
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.66;
+  color: rgba(255,255,255,0.9);
+  text-shadow: 0 1px 14px rgba(0,15,34,0.5);
+}
+
+.rg-hero__lede p {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .rg-hero__media {
+    min-height: 560px;
+    background-position: center, center;
+  }
+
+  .rg-hero__title {
+    top: clamp(112px, 16vh, 158px);
+  }
+
+  .rg-hero__headline {
+    font-size: clamp(38px, 12vw, 52px);
+  }
+
+  .rg-hero__copy {
+    padding-top: 122vh;
+    padding-bottom: 24vh;
+  }
+}

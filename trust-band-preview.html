@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trust Band — preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600&family=EB+Garamond:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  /* ---- trust band (same CSS as trust-band.css) ---- */
+  .trust-band{background:var(--c-surface-soft);padding:calc(var(--section-pad)*0.72) 0;border-top:1px solid var(--c-border-light);}
+  .trust-band__head{max-width:720px;margin-bottom:48px;}
+  .trust-band__headline{font-family:var(--font-serif);font-weight:500;font-size:clamp(26px,3vw,34px);line-height:1.18;letter-spacing:-0.01em;color:var(--c-text-primary);margin:0 0 16px;}
+  .trust-band__lede{font-family:var(--font-body);font-size:16px;line-height:1.6;color:var(--c-text-secondary);margin:0;}
+  .trust-band__steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:40px;}
+  .trust-step{position:relative;padding:22px 24px 24px;background:var(--c-surface-card);border:1px solid var(--c-border-light);border-left:3px solid var(--c-orange);border-radius:var(--radius-md);box-shadow:var(--shadow-card);transition:transform var(--dur-medium) var(--ease-default),box-shadow var(--dur-medium) var(--ease-default);}
+  .trust-step:hover{transform:translateY(-3px);box-shadow:var(--shadow-card-hover);}
+  .trust-step__num{display:block;font-family:var(--font-serif);font-weight:500;font-size:30px;line-height:1;color:var(--c-orange);margin-bottom:14px;}
+  .trust-step__name{font-family:var(--font-body);font-size:15px;font-weight:600;letter-spacing:0.1px;color:var(--c-text-primary);margin:0 0 6px;}
+  .trust-step__desc{font-family:var(--font-body);font-size:13.5px;line-height:1.55;color:var(--c-text-tertiary);margin:0;}
+  @media (max-width:900px){.trust-band__steps{grid-template-columns:1fr;gap:16px;}}
+
+  /* ---- preview-only context labels (not part of the deliverable) ---- */
+  .ctx{padding:34px 0;text-align:center;font-family:var(--font-body);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--c-text-tertiary);}
+  .ctx--white{background:#fff;border-bottom:1px dashed var(--c-border-mid);}
+  .ctx--soft{background:var(--c-surface-soft);border-top:1px dashed var(--c-border-mid);}
+  .reveal{opacity:1;transform:none;} /* force visible in static preview */
+</style>
+</head>
+<body>
+
+  <div class="ctx ctx--white">↑ end of “Geographic Reach” section (white)</div>
+
+  <!-- ===== TRUST BAND ===== -->
+  <section class="trust-band" aria-labelledby="trust-band-headline">
+    <div class="container">
+      <div class="trust-band__head reveal">
+        <span class="overline">Risk &amp; Governance</span>
+        <h2 class="trust-band__headline" id="trust-band-headline">Structured compliance, built into every transaction.</h2>
+        <p class="trust-band__lede">Tradeable applies a structured compliance and risk-management framework — supporting safer, more transparent, and better-controlled transactions for every counterparty.</p>
+      </div>
+      <div class="trust-band__steps">
+        <article class="trust-step reveal">
+          <span class="trust-step__num" aria-hidden="true">01</span>
+          <h3 class="trust-step__name">AML Screening</h3>
+          <p class="trust-step__desc">Screening counterparties using global compliance tools.</p>
+        </article>
+        <article class="trust-step reveal">
+          <span class="trust-step__num" aria-hidden="true">02</span>
+          <h3 class="trust-step__name">Counterparty Due Diligence</h3>
+          <p class="trust-step__desc">Sanctions, ownership, and transaction-risk screening.</p>
+        </article>
+        <article class="trust-step reveal">
+          <span class="trust-step__num" aria-hidden="true">03</span>
+          <h3 class="trust-step__name">Transaction Risk Controls</h3>
+          <p class="trust-step__desc">Structured payment, delivery, and repayment flows that reduce transaction risk.</p>
+        </article>
+      </div>
+      <a href="risk-governance.html" class="btn-text btn-text--orange reveal" style="font-size:14px;">
+        How we manage risk
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <div class="ctx ctx--soft">↓ start of “Who we work with” section (soft)</div>
+
+</body>
+</html>

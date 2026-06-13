@@ -1,0 +1,91 @@
+/* ============================================================
+   RISK & GOVERNANCE — HOME-PAGE TRUST BAND  (SEC-H08b)
+   Condensed teaser. Light field (flows from Geographic reach
+   into "Who we work with"). Navy/orange step chips nod to the
+   full risk-governance.html page. Append this to style.css.
+   ============================================================ */
+.trust-band {
+  background: var(--c-surface-soft);
+  padding: calc(var(--section-pad) * 0.72) 0;
+  border-top: 1px solid var(--c-border-light);
+}
+
+.trust-band__head {
+  max-width: 720px;
+  margin-bottom: 48px;
+}
+
+.trust-band__headline {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(26px, 3vw, 34px);
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  color: var(--c-text-primary);
+  margin: 0 0 16px;
+}
+
+.trust-band__lede {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--c-text-secondary);
+  margin: 0;
+}
+
+/* --- three steps --- */
+.trust-band__steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.trust-step {
+  position: relative;
+  padding: 22px 24px 24px;
+  background: var(--c-surface-card);
+  border: 1px solid var(--c-border-light);
+  border-left: 3px solid var(--c-orange);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--dur-medium) var(--ease-default),
+              box-shadow var(--dur-medium) var(--ease-default);
+}
+.trust-step:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.trust-step__num {
+  display: block;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 1;
+  color: var(--c-orange);
+  margin-bottom: 14px;
+}
+
+.trust-step__name {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+  color: var(--c-text-primary);
+  margin: 0 0 6px;
+}
+
+.trust-step__desc {
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--c-text-tertiary);
+  margin: 0;
+}
+
+/* --- responsive --- */
+@media (max-width: 900px) {
+  .trust-band__steps { grid-template-columns: 1fr; gap: 16px; }
+  .trust-step { border-left-width: 3px; }
+}
